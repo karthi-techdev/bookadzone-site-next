@@ -1,5 +1,5 @@
 {
-  "name": "bookad",
+  "name": "bookadzone-site",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,13 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@types/leaflet": "^1.9.20",
+    "@fontsource-variable/urbanist": "^5.2.7",
     "clsx": "^2.1.1",
-    "leaflet": "^1.9.4",
+    "framer-motion": "^12.23.16",
+    "hamburger-react": "^2.5.2",
     "next": "15.5.4",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "react-leaflet": "^5.0.0"
+    "react-icons": "^5.5.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
